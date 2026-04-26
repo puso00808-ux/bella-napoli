@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel Admin · Bella Napoli</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="admin-body">
+  <!-- ===== LOGIN ===== -->
+  <section id="loginView">
+    <div class="login-card">
+      <h2>🍕 Panel Admin</h2>
+      <p class="hint">Inicia sesión para gestionar las reservas de Bella Napoli.</p>
+      <form id="loginForm" novalidate>
+        <label>
+          Email
+          <input type="email" name="email" required placeholder="admin@bellanapoli.es" autocomplete="username" />
+        </label>
+        <label>
+          Contraseña
+          <input type="password" name="password" required placeholder="••••••••" autocomplete="current-password" />
+        </label>
+        <button type="submit" class="btn btn-primary btn-block" id="loginBtn">Entrar</button>
+        <p class="admin-message" id="loginMessage"></p>
+      </form>
+      <p class="hint" style="margin-top:18px">
+        <a href="/">← Volver al sitio</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== DASHBOARD ===== -->
+  <section id="dashboardView" style="display:none">
+    <header class="admin-topbar">
+      <div class="container">
+        <a href="/" class="logo">
+          <span class="logo-mark">🍕</span>
+          <span class="logo-text">Bella Napoli · Admin</span>
+        </a>
+        <div style="display:flex; gap:14px; align-items:center">
+          <span class="admin-user" id="adminUser"></span>
+          <button class="admin-btn" id="logoutBtn">Cerrar sesión</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <h2 style="margin-bottom: 20px">Reservas</h2>
+
+      <div class="admin-toolbar">
+        <label>
+          Desde
+          <input type="date" id="filterDesde" />
+        </label>
+        <label>
+          Hasta
+          <input type="date" id="filterHasta" />
+        </label>
+        <label>
+          Email
+          <input type="email" id="filterEmail" placeholder="cliente@email.com" />
+        </label>
+        <button class="admin-btn" id="filterBtn">Filtrar</button>
+        <button class="btn-danger" id="clearFiltersBtn" type="button">Limpiar</button>
+        <div class="spacer"></div>
+        <span class="admin-count" id="adminCount">—</span>
+      </div>
+
+      <p class="admin-message" id="adminMessage"></p>
+
+      <div class="admin-table-wrap">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>Nombre</th>
+              <th>Email</th>
+              <th>Fecha</th>
+              <th>Hora</th>
+              <th>Personas</th>
+              <th>Creada</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="reservasTbody">
+            <tr><td colspan="7" class="admin-empty">Cargando…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </section>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>

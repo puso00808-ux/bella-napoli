@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bella Napoli - Restaurante italiano moderno. Pizzas napolitanas al horno de leña, pasta fresca y reservas online." />
+  <title>Bella Napoli · Restaurante Italiano</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#inicio" class="logo">
+        <span class="logo-mark">🍕</span>
+        <span class="logo-text">Bella Napoli</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#inicio">Inicio</a>
+        <a href="#carta">Carta</a>
+        <a href="#galeria">Galería</a>
+        <a href="#sobre">Sobre nosotros</a>
+        <a href="#reservas">Reservas</a>
+        <a href="#contacto">Contacto</a>
+        <a href="/admin.html" class="nav-admin">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="eyebrow fade-up">Auténtica cocina italiana · desde 1985</p>
+      <h1 class="fade-up" style="--delay:.1s">
+        Bienvenidos a <span class="accent">Bella Napoli</span>
+      </h1>
+      <p class="subtitle fade-up" style="--delay:.2s">
+        Sabores del sur de Italia en cada plato. Pizzas al horno de leña, pasta fresca hecha a
+        mano y una carta pensada para compartir en familia.
+      </p>
+      <div class="hero-cta fade-up" style="--delay:.3s">
+        <a href="#reservas" class="btn btn-primary">Reservar mesa</a>
+        <a href="#carta" class="btn btn-ghost">Ver carta</a>
+      </div>
+
+      <div class="hero-scroll fade-up" style="--delay:.5s" aria-hidden="true">
+        <span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CARTA ===== -->
+  <section class="section" id="carta">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Nuestra carta</p>
+        <h2>Sabores de Napoli</h2>
+        <p class="section-sub">Seleccionamos los mejores ingredientes italianos para ofrecerte una experiencia inolvidable.</p>
+      </header>
+
+      <div class="dishes-grid">
+        <!-- Pizza Margherita -->
+        <article class="dish reveal" style="--delay:0s">
+          <div class="dish-img" style="background-image:url('https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?auto=format&fit=crop&w=900&q=80')"></div>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3>Pizza Margherita</h3>
+              <span class="price">12 €</span>
+            </div>
+            <p>Tomate San Marzano, mozzarella fior di latte, albahaca fresca y aceite de oliva virgen extra.</p>
+            <span class="tag">🍕 Pizza</span>
+          </div>
+        </article>
+
+        <!-- Pizza Diavola -->
+        <article class="dish reveal" style="--delay:.05s">
+          <div class="dish-img" style="background-image:url('https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=900&q=80')"></div>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3>Pizza Diavola</h3>
+              <span class="price">14 €</span>
+            </div>
+            <p>Salami picante napolitano, mozzarella, tomate y un toque de guindilla calabresa.</p>
+            <span class="tag">🍕 Pizza</span>
+          </div>
+        </article>
+
+        <!-- Quattro Formaggi -->
+        <article class="dish reveal" style="--delay:.1s">
+          <div class="dish-img" style="background-image:url('https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80')"></div>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3>Quattro Formaggi</h3>
+              <span class="price">15 €</span>
+            </div>
+            <p>Mozzarella, gorgonzola DOP, parmigiano reggiano y provolone ahumado.</p>
+            <span class="tag">🍕 Pizza</span>
+          </div>
+        </article>
+
+        <!-- Spaghetti Carbonara -->
+        <article class="dish reveal" style="--delay:.15s">
+          <div class="dish-img" style="background-image:url('https://images.unsplash.com/photo-1612874742237-6526221588e3?auto=format&fit=crop&w=900&q=80')"></div>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3>Spaghetti Carbonara</h3>
+              <span class="price">13 €</span>
+            </div>
+            <p>Receta romana tradicional: guanciale, huevo, pecorino y pimienta negra.</p>
+            <span class="tag">🍝 Pasta</span>
+          </div>
+        </article>
+
+        <!-- Tagliatelle al Ragù -->
+        <article class="dish reveal" style="--delay:.2s">
+          <div class="dish-img" style="background-image:url('https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=900&q=80')"></div>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3>Tagliatelle al Ragù</h3>
+              <span class="price">14 €</span>
+            </div>
+            <p>Pasta fresca al huevo con ragù boloñés cocinado 6 horas a fuego lento.</p>
+            <span class="tag">🍝 Pasta</span>
+          </div>
+        </article>
+
+        <!-- Lasagna -->
+        <article class="dish reveal" style="--delay:.25s">
+          <div class="dish-img" style="background-image:url('https://images.unsplash.com/photo-1619895092538-128341789043?auto=format&fit=crop&w=900&q=80')"></div>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3>Lasagna della Nonna</h3>
+              <span class="price">15 €</span>
+            </div>
+            <p>Capas de pasta fresca, ragù, bechamel y parmigiano gratinados al horno.</p>
+            <span class="tag">🍝 Pasta</span>
+          </div>
+        </article>
+
+        <!-- Tiramisù -->
+        <article class="dish reveal" style="--delay:.3s">
+          <div class="dish-img" style="background-image:url('https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=900&q=80')"></div>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3>Tiramisù Clásico</h3>
+              <span class="price">7 €</span>
+            </div>
+            <p>Savoiardi bañados en espresso, crema de mascarpone y cacao amargo en polvo.</p>
+            <span class="tag">🍰 Postre</span>
+          </div>
+        </article>
+
+        <!-- Chianti -->
+        <article class="dish reveal" style="--delay:.35s">
+          <div class="dish-img" style="background-image:url('https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=80')"></div>
+          <div class="dish-body">
+            <div class="dish-head">
+              <h3>Chianti DOCG</h3>
+              <span class="price">5 € · copa</span>
+            </div>
+            <p>Tinto toscano de sangiovese, notas de cereza y un final largo y especiado.</p>
+            <span class="tag">🍷 Bebida</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALERÍA ===== -->
+  <section class="section section-alt" id="galeria">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Galería</p>
+        <h2>Un rincón de Italia en Madrid</h2>
+        <p class="section-sub">Atmósfera cálida, horno de leña a la vista y mesas donde cada detalle importa.</p>
+      </header>
+
+      <div class="gallery">
+        <div class="gallery-item reveal" style="--delay:0s;background-image:url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=80')"></div>
+        <div class="gallery-item reveal" style="--delay:.05s;background-image:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80')"></div>
+        <div class="gallery-item reveal" style="--delay:.1s;background-image:url('https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=900&q=80')"></div>
+        <div class="gallery-item reveal" style="--delay:.15s;background-image:url('https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=900&q=80')"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOBRE NOSOTROS ===== -->
+  <section class="section" id="sobre">
+    <div class="container about-grid">
+      <div class="about-text reveal">
+        <p class="eyebrow">Sobre nosotros</p>
+        <h2>Una historia con mucho sabor</h2>
+        <p>
+          Desde 1985, la familia Esposito trae a tu mesa la tradición napolitana: horno de leña,
+          masa fermentada 48 horas y recetas transmitidas de generación en generación.
+        </p>
+        <p>
+          En <strong>Bella Napoli</strong> combinamos autenticidad y modernidad en un ambiente
+          cálido, perfecto para una cena romántica, una comida familiar o una celebración
+          especial.
+        </p>
+        <div class="about-stats">
+          <div class="stat"><strong>+35</strong><span>años de tradición</span></div>
+          <div class="stat"><strong>100%</strong><span>ingredientes italianos</span></div>
+          <div class="stat"><strong>4.9★</strong><span>valoración media</span></div>
+        </div>
+      </div>
+      <div class="about-image reveal">
+        <div
+          class="about-photo"
+          style="background-image:url('https://images.unsplash.com/photo-1542528180-a1208c5169a5?auto=format&fit=crop&w=1000&q=80')"
+          role="img"
+          aria-label="Chef preparando pasta fresca"
+        ></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIOS ===== -->
+  <section class="section section-alt" id="testimonios">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Testimonios</p>
+        <h2>Lo que dicen nuestros clientes</h2>
+      </header>
+
+      <div class="testimonials">
+        <figure class="testimonial reveal">
+          <blockquote>«La mejor pizza napolitana que he probado fuera de Nápoles. Masa ligera, sabor brutal.»</blockquote>
+          <figcaption>— Laura G. · ★★★★★</figcaption>
+        </figure>
+        <figure class="testimonial reveal" style="--delay:.1s">
+          <blockquote>«El tiramisù es pecado mortal. Volveremos sí o sí.»</blockquote>
+          <figcaption>— Marco R. · ★★★★★</figcaption>
+        </figure>
+        <figure class="testimonial reveal" style="--delay:.2s">
+          <blockquote>«Trato exquisito y ambiente de película italiana. Reservamos para aniversario y acertamos.»</blockquote>
+          <figcaption>— Carlos & Ana · ★★★★★</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESERVAS ===== -->
+  <section class="section reservas-section" id="reservas">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Reservas</p>
+        <h2>Reserva tu mesa</h2>
+        <p class="section-sub">Completa el formulario y recibirás tu confirmación al instante.</p>
+      </header>
+
+      <form id="reservaForm" class="reserva-form reveal" novalidate>
+        <div class="form-row">
+          <label>
+            Nombre completo
+            <input type="text" name="nombre" required minlength="2" maxlength="100" placeholder="Tu nombre" />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required placeholder="tu@email.com" />
+          </label>
+        </div>
+
+        <div class="form-row form-row-3">
+          <label>
+            Fecha
+            <input type="date" name="fecha" required />
+          </label>
+          <label>
+            Hora
+            <input type="time" name="hora" required />
+          </label>
+          <label>
+            Personas
+            <input type="number" name="personas" required min="1" max="20" value="2" />
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+          Confirmar reserva
+        </button>
+
+        <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO / FOOTER ===== -->
+  <footer class="footer" id="contacto">
+    <div class="container footer-grid">
+      <div>
+        <h3 class="footer-title">Bella Napoli</h3>
+        <p>Auténtica cocina italiana desde 1985.</p>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <p>📍 Calle Italia, 42 · Madrid</p>
+        <p>📞 +34 910 000 000</p>
+        <p>✉️ hola@bellanapoli.es</p>
+      </div>
+      <div>
+        <h4>Horario</h4>
+        <p>Lun–Jue: 13:00 – 23:00</p>
+        <p>Vie–Sáb: 13:00 – 00:30</p>
+        <p>Dom: 13:00 – 22:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Bella Napoli · Hecho con ❤️ en Madrid · <a href="/admin.html">Panel admin</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
